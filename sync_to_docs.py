@@ -39,6 +39,13 @@ def write_static():
         shutil.copy2(PUBLIC / "assets" / css, DOCS / "_assets" / css)
     (DOCS / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+    # 리포 루트(…/sales-landing/) 접속 시 404 방지 — 건설 랜딩으로 리다이렉트 (UTM 쿼리 보존)
+    (DOCS / "index.html").write_text(
+        '<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8">'
+        '<meta name="robots" content="noindex, nofollow">'
+        '<script>location.replace("./construction/" + location.search);</script>'
+        '<meta http-equiv="refresh" content="0; url=./construction/">'
+        '<title>Docenty</title></head><body></body></html>\n', encoding="utf-8")
     for domain in ("interior", "hospital"):
         d = DOCS / domain
         d.mkdir(parents=True, exist_ok=True)
