@@ -1,6 +1,6 @@
-# docenty-sales-landing — GitHub Pages 배포 전용 리포 (260713)
+# sales-landing — GitHub Pages 배포 전용 리포 (260713)
 
-도메인별 영업 랜딩의 **읽기 전용 배포 사본**. 원격: `docenty-ehk/docenty-sales-landing` (Private).
+도메인별 영업 랜딩의 **읽기 전용 배포 사본**. 원격: `docenty-ehk/sales-landing` (Private).
 
 ## 역할 분리 (중요)
 
@@ -28,7 +28,7 @@ docs\
 ## GitHub Pages 설정 (본부장 직접 — 외부 설정)
 
 Settings → Pages → Source: `Deploy from a branch` → Branch `main` / 폴더 `/docs` → Save.
-배포 URL 예상: `https://docenty-ehk.github.io/docenty-sales-landing/construction/`
+배포 URL 예상: `https://docenty-ehk.github.io/sales-landing/construction/`
 
 ## Pages URL 확정 후 남은 일 (Code 담당)
 
