@@ -1,0 +1,25 @@
+/* ─────────────────────────────────────────────────────────────
+   PDE 브리지 v1.0 · 260712
+   정본 디자인시스템 = 07_AI테크벤치\proposal_design_engine\design_system\ (PDE).
+   이 파일은 PDE 토큰(--pde-*)을 건설 캠페인 팔레트(docenty-style.css)에 매핑하는
+   오버라이드 프로필 — 영업키트 페이지에 PDE 컴포넌트를 넣을 때 tokens.css →
+   components.css → 이 파일 순으로 로드하면 캠페인 톤으로 렌더된다.
+   ★ 새 디자인 시스템을 만들지 않는다. 신규 원페이저·문의폼은 PDE 팩 기반으로 제작(지시 260712).
+   ───────────────────────────────────────────────────────────── */
+:root{
+  /* 캠페인 브랜드 (docenty-style.css --brand-* 계열과 일치) */
+  --pde-brand:       #1f5c92;   /* = --brand-600 */
+  --pde-brand-deep:  #0b2239;   /* = --brand-900 (사이드바·헤더 딥컬러) */
+  --pde-brand-soft:  #2f7ac0;   /* = --brand-500 */
+  --pde-brand-faint: #eef4fa;   /* = --bg-panel */
+  --pde-accent:      #f5a623;   /* = --accent (캠페인 포인트) */
+
+  --pde-ink:   #16202b;         /* = --ink */
+  --pde-muted: #45535f;         /* = --ink-soft */
+  --pde-faint: #6b7885;         /* = --ink-mute */
+  --pde-line:  #e3e8ee;         /* = --line */
+  --pde-panel: #f5f8fb;         /* = --bg-soft */
+
+  --pde-radius:14px;            /* = --radius */
+  --pde-radius-sm:10px;
+}
