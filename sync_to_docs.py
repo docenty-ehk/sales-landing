@@ -46,6 +46,14 @@ def write_static():
         '<script>location.replace("./construction/" + location.search);</script>'
         '<meta http-equiv="refresh" content="0; url=./construction/">'
         '<title>Docenty</title></head><body></body></html>\n', encoding="utf-8")
+    # 콜드메일 삽입 이미지(Gmail은 로컬 경로 못 읽음 → 여기서 호스팅, 메일 HTML이 절대 URL 참조)
+    mail_dir = DOCS / "_assets" / "mail"
+    mail_dir.mkdir(parents=True, exist_ok=True)
+    coldmail = HERE.parent / "_work" / "05_콜드메일"
+    for img in ("hero_landing_260714.png", "cm13_landing_full.png"):
+        src = coldmail / img
+        if src.exists():
+            shutil.copy2(src, mail_dir / img)
     for domain in ("interior", "hospital"):
         d = DOCS / domain
         d.mkdir(parents=True, exist_ok=True)
